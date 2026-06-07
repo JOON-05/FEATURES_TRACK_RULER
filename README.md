@@ -1,4 +1,4 @@
-# AI Omni-Tracker Matrix 
+# Real-Time Facial Mesh & Skeletal Hand Ruler
 
 A real-time, computer vision dashboard suite built with Python, OpenCV, and the modern MediaPipe Tasks API. This repository houses standalone and concurrent inference engines designed to map high-density facial landmark nodes and 21-joint skeletal hand frameworks within an interactive fullscreen dashboard environment.
 
